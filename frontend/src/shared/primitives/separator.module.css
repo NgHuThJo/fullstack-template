@@ -1,0 +1,14 @@
+.separator {
+  flex-shrink: 0;
+  background: var(--color-border-input-primary);
+}
+
+.horizontal {
+  width: 100%;
+  height: 1px;
+}
+
+.vertical {
+  align-self: stretch;
+  width: 1px;
+}

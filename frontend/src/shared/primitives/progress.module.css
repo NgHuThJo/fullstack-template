@@ -1,0 +1,16 @@
+.progress {
+  position: relative;
+  width: 100%;
+  height: 0.5rem;
+  border-radius: 9999px;
+  overflow: hidden;
+  background-color: var(--c-primary);
+}
+
+.progress-indicator {
+  flex: 1 1 0%;
+  height: 100%;
+  width: 100%;
+  background-color: var(--c-heading);
+  transition: all 0.2s ease;
+}

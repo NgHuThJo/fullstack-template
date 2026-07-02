@@ -1,0 +1,37 @@
+.logo {
+  height: 1.75rem;
+}
+
+.background {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+.icon-small {
+  width: 2.5rem;
+  min-width: 2.5rem;
+  height: 2.5rem;
+  min-height: 2.5rem;
+}
+
+.icon-medium {
+  width: 5rem;
+  min-width: 5rem;
+  height: 3.75rem;
+  min-height: 3.75rem;
+}
+
+.icon-large {
+  width: 7.5rem;
+  min-width: 7.5rem;
+  height: 7.5rem;
+  min-height: 7.5rem;
+}
+
+.icon-x-small {
+  width: 1.5rem;
+  min-width: 1.5rem;
+  height: 1.5rem;
+  min-height: 1.5rem;
+}

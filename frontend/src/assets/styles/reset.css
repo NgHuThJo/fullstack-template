@@ -1,0 +1,127 @@
+@layer base;
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font: inherit;
+    color: inherit;
+  }
+
+  html {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 100%;
+    overflow: auto;
+  }
+
+  body {
+    flex-grow: 1;
+    font-family: var(--font-family-content);
+    font-weight: var(--font-weight-general-primary);
+    font-size: var(--font-size-content-primary);
+    color: var(--color-text-primary);
+    /* Spec recommends setting background stuff on body */
+    background-color: var(--color-background-canvas-primary);
+  }
+
+  a,
+  button,
+  input,
+  label {
+    cursor: pointer;
+  }
+
+  p,
+  figcaption {
+    max-width: 65ch;
+  }
+
+  a {
+    display: inline-block;
+    font-weight: var(--font-weight-action);
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: revert;
+    }
+  }
+
+  button {
+    border: none;
+    font-weight: var(--font-weight-action);
+    background-color: transparent;
+    transition: opacity var(--transition-duration);
+
+    &:hover {
+      opacity: 0.5;
+    }
+  }
+  input {
+    background-color: transparent;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-weight: var(--font-weight-heading);
+    font-size: revert;
+    text-wrap: balance;
+  }
+
+  img {
+    display: block;
+    max-inline-size: 100%;
+  }
+
+  li,
+  ol,
+  ul {
+    list-style: none;
+  }
+
+  textarea {
+    width: 100%;
+    min-height: 10em;
+    padding: 0.2em;
+    background-color: #ddd;
+    overflow: auto;
+    cursor: text;
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    border: 0;
+    white-space: nowrap;
+    clip: rect(0, 0, 0, 0);
+    overflow: hidden;
+  }
+
+  /* Root styles */
+  #root {
+    display: grid;
+    grid-template-rows: 1fr;
+    min-width: 20rem;
+    height: 100%;
+    line-height: 1.2;
+  }
+
+  @media (prefers-reduced-motion) {
+    * {
+      animation: none !important;
+      transition: none !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}

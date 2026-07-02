@@ -1,0 +1,45 @@
+{
+  "version": "0.2.0",
+  "compounds": [
+    {
+      "name": "Debug Full Stack",
+      "configurations": [".NET Core Dev (Debug)", "Vite Dev (Debug)"],
+      "stopAll": true
+    }
+  ],
+  "configurations": [
+    {
+      // Use IntelliSense to find out which attributes exist for C# debugging
+      // Use hover for the description of the existing attributes
+      // For further information visit https://github.com/dotnet/vscode-csharp/blob/main/debugger-launchjson.md.
+      "name": ".NET Core Dev (Debug)",
+      "type": "coreclr",
+      "request": "launch",
+      // If you have changed target framework/frontends, make sure to update the program path.
+      "program": "dotnet",
+      "args": ["${workspaceFolder}/backend/Src/bin/Debug/net10.0/backend.dll"],
+      "preLaunchTask": "build",
+      "postDebugTask": "terminate backend dev server",
+      "cwd": "${workspaceFolder}/backend/Src",
+      "stopAtEntry": false,
+      "console": "integratedTerminal",
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    },
+    {
+      "name": "Vite Dev (Debug)",
+      "type": "chrome",
+      "request": "launch",
+      "url": "https://localhost:5173",
+      "preLaunchTask": "start vite dev server",
+      "postDebugTask": "terminate vite dev server",
+      "webRoot": "${workspaceFolder}/frontend",
+      "sourceMaps": true,
+      "sourceMapPathOverrides": {
+        "/src/*": "${webRoot}/src/*"
+      },
+      "enableContentValidation": false
+    }
+  ]
+}
